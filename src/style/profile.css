@@ -1,0 +1,83 @@
+.profile-page {
+    padding: 60px 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f9f9f9;
+  }
+  
+  .profile-details {
+    background: #1f1f1f;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    animation: fadeSlide 0.5s ease;
+  }
+  
+  .profile-details h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff6a00;
+  }
+  
+  .profile-details p {
+    font-size: 18px;
+    margin: 12px 0;
+  }
+  
+  .edit-btn,
+  .logout-btn {
+    margin-top: 25px;
+    padding: 10px 20px;
+    background-color: #ff6a00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s ease;
+    font-weight: 500;
+  }
+  
+  .edit-btn:hover,
+  .logout-btn:hover {
+    background-color: #e65b00;
+    transform: scale(1.05);
+  }
+  
+  @keyframes fadeSlide {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* ✅ Responsive for mobile */
+  @media (max-width: 600px) {
+    .profile-details {
+      padding: 25px;
+      border-radius: 10px;
+    }
+  
+    .profile-details p {
+      font-size: 16px;
+    }
+  
+    .edit-btn,
+    .logout-btn {
+      padding: 8px 16px;
+      font-size: 14px;
+      margin-top: 18px;
+    }
+  }
+  

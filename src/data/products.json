@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Dress First ",
+    "subtitle": "Special Edition",
+    "price": "$3500",
+    "image": "product image 1.jpg",
+    "slug": "luxury-dress-first-edition"
+  },
+  {
+    "id": 2,
+    "title": "Luxury Black Clothing",
+    "subtitle": "Luxury Collection",
+    "price": "$1050",
+    "image": "product image 2.jpg",
+    "slug": "luxury-black-clothing"
+  },
+  {
+    "id": 3,
+    "title": "Luxury Blue Dress",
+    "subtitle": "Summer Edition",
+    "price": "$5000",
+    "image": "product image 3.jpg",
+    "slug": "luxury-blue-dress"
+  },
+  {
+    "id": 4,
+    "title": "Special Brown Dress",
+    "subtitle": "Unique Collection",
+    "price": "$2500",
+    "image": "product image 4.jpg",
+    "slug": "special-brown-dress"
+  },
+  {
+    "id": 5,
+    "title": "Special Luxury Dress",
+    "subtitle": "Unique Collection",
+    "price": "$5200",
+    "image": "product image 5.jpg",
+    "slug": "special-luxury-dress"
+  },
+  {
+    "id": 6,
+    "title": "Super Luxury Dress",
+    "subtitle": "Luxury Collection",
+    "price": "$8500",
+    "image": "product image 6.jpg",
+    "slug": "super-luxury-dress"
+  },
+  {
+    "id": 7,
+    "title": "Luxury Red Dress",
+    "subtitle": "Summer Edition",
+    "price": "$4000",
+    "image": "product image 7.jpg",
+    "slug": "luxury-red-dress"
+  },
+  {
+    "id": 8,
+    "title": "Luxury White Dress",
+    "subtitle": "Special Edition",
+    "price": "$3000",
+    "image": "product image 9.jpg",
+    "slug": "luxury-white-dress"
+  },
+  {
+    "id": 9,
+    "title": "Luxury Black Dress",
+    "subtitle": "Special Edition",
+    "price": "$4500",
+    "image": "product image 10.jpg",
+    "slug": "luxury-black-dress"
+  },
+  {
+    "id": 10,
+    "title": "Luxury Green Dress",
+    "subtitle": "Summer Edition",
+    "price": "$6000",
+    "image": "product image 11.jpg",
+    "slug": "luxury-green-dress"
+  },
+  {
+    "id": 11,
+    "title": "Luxury Yellow Dress",
+    "subtitle": "Special Edition",
+    "price": "$7000",
+    "image": "product image 12.jpg",
+    "slug": "luxury-yellow-dress"
+  },
+  {
+    "id": 12,
+    "title": "Luxury Pink Dress",
+    "subtitle": "Summer Edition",
+    "price": "$8000",
+    "image": "product image 13.jpg",
+    "slug": "luxury-pink-dress"
+  },
+  {
+    "id": 13,
+    "title": "Luxury Purple Dress",
+    "subtitle": "Special Edition",
+    "price": "$9000",
+    "image": "product image 14.jpg",
+    "slug": "luxury-purple-dress"
+  },
+  {
+    "id": 14,
+    "title": "Luxury Orange Dress",
+    "subtitle": "Summer Edition",
+    "price": "$10000",
+    "image": "product image 15.jpg",
+    "slug": "luxury-orange-dress"
+  },
+  {
+    "id": 15,
+    "title": "Luxury Gray Dress",
+    "subtitle": "Special Edition",
+    "price": "$11000",
+    "image": "product image 16.jpg",
+    "slug": "luxury-gray-dress"
+  },
+  {
+    "id": 16,
+    "title": "Luxury Brown Dress",
+    "subtitle": "Summer Edition",
+    "price": "$12000",
+    "image": "product image 17.jpg",
+    "slug": "luxury-brown-dress"
+  },
+  {
+    "id": 17,
+    "title": "Luxury Gold Dress",
+    "subtitle": "Special Edition",
+    "price": "$13000",
+    "image": "product image 18.jpg",
+    "slug": "luxury-gold-dress"
+  }
+]
